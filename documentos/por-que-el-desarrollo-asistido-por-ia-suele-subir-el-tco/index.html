@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Por qué el desarrollo asistido por IA suele subir el TCO · Bitácora SOFTWARE502</title>
+  <meta name="description" content="Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://blog.software502.com/documentos/por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bitácora SOFTWARE502">
+  <meta property="og:title" content="Por qué el desarrollo asistido por IA suele subir el TCO · Bitácora SOFTWARE502">
+  <meta property="og:description" content="Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…">
+  <meta property="og:url" content="https://blog.software502.com/documentos/por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco/">
+  <meta property="article:published_time" content="2026-11-24">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Por qué el desarrollo asistido por IA suele subir el TCO","description":"Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…","datePublished":"2026-11-24","dateModified":"2026-11-24","mainEntityOfPage":"https://blog.software502.com/documentos/por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco/","author":{"@type":"Organization","name":"SOFTWARE502"},"publisher":{"@type":"Organization","name":"SOFTWARE502","url":"https://www.software502.com"}}</script>
+</head>
+<body>
+  <main>
+    <p><a href="../../">Bitácora SOFTWARE502</a></p>
+    <article><h1>Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras)</h1>
+<p> <strong>Nov 24, 2026 ·</strong></p>
+<blockquote>
+<p> La IA puede escribir código en segundos. Lo caro viene después: revisarlo, corregirlo, integrarlo y mantenerlo durante años. Esta es la parte que casi nadie incluye en el presupuesto.</p>
+</blockquote>
+<h2>El mito de la &quot;velocidad gratis&quot;</h2>
+<p>Casi todos los anuncios de herramientas de IA para programar prometen lo mismo: desarrollar varias veces más rápido. Y es cierto que hoy un asistente puede generar en minutos un CRUD completo, una integración con una API o una pantalla de reportes que antes tomaba días.</p>
+<p>Pero escribir líneas de código nunca fue la parte más cara del software. En cualquier proyecto real, el costo se concentra en otras cosas: entender bien qué se necesita, verificar que lo construido funciona en todos los casos, integrarlo con lo que ya existe y mantenerlo vivo cuando el negocio cambia. A eso lo llamamos <strong>Costo Total de Propiedad (TCO)</strong>: no lo que cuesta construir la primera versión, sino lo que cuesta tener ese sistema funcionando, seguro y evolucionando durante 2, 3 o 5 años.</p>
+<p>Los datos empiezan a confirmar lo que muchos equipos ya sienten en la práctica. En 2025, la organización de investigación METR hizo un experimento controlado con 16 desarrolladores experimentados trabajando en 246 tareas reales de proyectos que conocían a fondo. Antes de empezar, los desarrolladores estimaban que la IA les haría un 24% más rápidos. El resultado medido fue el contrario: con IA tardaron <strong>un 19% más</strong>. Y lo más revelador: al terminar, seguían creyendo que la IA les había acelerado un 20%.</p>
+<p>Ese estudio tiene límites (muestra pequeña, herramientas de principios de 2025, desarrolladores que ya dominaban su código) y no significa que la IA no sirva. Significa algo más útil: <strong>la sensación de velocidad no es lo mismo que la productividad real</strong>, y quien decide un presupuesto debería saberlo.</p>
+<p>A nivel de industria, el informe DORA de Google de 2024 encontró que por cada 25% de aumento en la adopción de IA, la estabilidad de las entregas de software bajaba un 7,2% estimado. En la edición 2025, con casi el 90% de los profesionales usando IA, la velocidad de entrega ya mejora con la adopción, pero la relación con la estabilidad sigue siendo negativa. Traducido: <strong>entregamos más rápido, pero se rompe más</strong>.</p>
+<h2>Por qué un prompt vago produce código plausible pero frágil</h2>
+<p>Un modelo de lenguaje está optimizado para producir algo que <em>parezca</em> correcto. Si le pides &quot;hazme un módulo de facturación&quot;, te dará un módulo de facturación razonable… para una empresa genérica. No sabe que en Guatemala necesitas factura electrónica FEL con un certificador autorizado, que tu cliente maneja precios en quetzales y dólares, que hay clientes exentos de IVA o que el área contable cierra el mes con un proceso específico.</p>
+<p>Cuando la instrucción es ambigua, la IA rellena los huecos con suposiciones. Y esas suposiciones no aparecen marcadas en rojo: quedan escondidas dentro de un código limpio, bien formateado y con buenos nombres de variables. Ese es el problema de fondo. <strong>El código generado por IA falla de forma silenciosa</strong>: compila, pasa la demo y se rompe en producción, en el caso límite que nadie especificó.</p>
+<h2>Dónde se dispara realmente el TCO</h2>
+<h3>1. Verificación y pruebas</h3>
+<p>Revisar código ajeno siempre ha costado más que escribirlo. Con IA, el volumen de código a revisar crece mucho, y cada línea &quot;parece correcta&quot; a simple vista. Eso obliga a un tipo de atención más cansada y lenta: buscar errores lógicos en algo que se ve bien. Si el equipo no revisa con rigor, el costo no desaparece; solo se traslada a producción, donde arreglarlo cuesta mucho más y además afecta a clientes.</p>
+<h3>2. Acoplamiento y falta de arquitectura</h3>
+<p>La IA resuelve muy bien el problema que tiene delante, pero no ve el sistema completo a menos que se lo des. El resultado típico son parches rápidos: una consulta directa a la base de datos donde debía usarse un servicio, lógica de negocio duplicada en tres pantallas, una dependencia nueva que nadie aprobó. Cada parche funciona por separado. Juntos, crean un sistema donde cambiar una cosa rompe otras dos.</p>
+<h3>3. Mantenimiento y evolución</h3>
+<p>Aquí está la factura más grande, y llega meses después. Cuando el negocio cambia una regla (una nueva tasa, un nuevo tipo de cliente, una integración con un ERP o con un banco), alguien tiene que modificar ese código. Si no existe una especificación que explique <em>qué</em> hace cada parte y <em>por qué</em>, ese alguien tiene que hacer arqueología: leer, adivinar la intención, probar y cruzar los dedos. Y si el desarrollador original se fue, o si el código lo escribió un asistente que nadie entendió del todo, el costo se multiplica.</p>
+<h3>4. Seguridad y cumplimiento</h3>
+<p>El código generado puede incluir validaciones incompletas, secretos en el lugar equivocado o librerías con vulnerabilidades conocidas. Para una empresa que maneja datos de clientes, pagos o información regulada, un descuido así no es un bug: es un riesgo legal y reputacional.</p>
+<h2>De &quot;pedir código&quot; a trabajar con especificaciones (SDD)</h2>
+<p>La solución no es dejar de usar IA. Es cambiar el orden del trabajo. El <strong>desarrollo guiado por especificaciones</strong> (Spec-Driven Development, SDD) propone algo sencillo: antes de pedir una sola línea de código, se define por escrito y de forma verificable:</p>
+<ul>
+<li><strong>El qué</strong>: qué debe hacer la funcionalidad, en lenguaje de negocio.</li>
+<li><strong>El por qué</strong>: qué problema resuelve y para quién.</li>
+<li><strong>Los criterios de aceptación</strong>: cómo sabremos que está bien hecho. Por ejemplo: &quot;si el cliente es exento, la factura se emite sin IVA y con la frase legal correspondiente&quot;.</li>
+<li><strong>Las restricciones</strong>: tecnología, integraciones, seguridad, rendimiento, normativa.</li>
+<li><strong>Lo que queda fuera</strong>: qué <em>no</em> se va a construir en esta entrega.</li>
+</ul>
+<p>Con esa especificación, la IA deja de adivinar. Trabaja contra un contrato claro, y el equipo puede comprobar el resultado contra criterios concretos en lugar de &quot;se ve bien&quot;. Las pruebas automáticas se escriben a partir de los criterios de aceptación, la revisión de código se vuelve más rápida porque se sabe qué buscar, y el siguiente desarrollador (humano o agente) hereda un documento que explica la intención, no solo el código.</p>
+<h3>Cómo combinarlo con una forma de trabajo ágil</h3>
+<p>SDD no significa volver a documentos de 200 páginas ni a proyectos en cascada. Funciona muy bien con sprints cortos:</p>
+<ol>
+<li><strong>Al inicio del sprint</strong>, cada historia de usuario se convierte en una especificación breve: objetivo, criterios de aceptación y restricciones. Una o dos páginas bastan.</li>
+<li><strong>Durante el sprint</strong>, los asistentes o agentes de IA implementan contra esa especificación, en tareas pequeñas y trazables.</li>
+<li><strong>Al cierre</strong>, la verificación se hace contra los criterios definidos, no contra la impresión del momento. Si algo cambió en el camino, se actualiza la especificación, no solo el código.</li>
+</ol>
+<p>El resultado es un ciclo en el que la IA aporta velocidad donde realmente la tiene (escribir, refactorizar, generar pruebas) y el equipo humano mantiene el control donde se decide la calidad: entender el negocio, diseñar la arquitectura y validar.</p>
+<h2>Qué significa esto para una MiPyME o empresa que contrata software</h2>
+<p>Si usted es gerente o dueño de una empresa en Centroamérica y está evaluando un desarrollo, una automatización o un proveedor que promete &quot;hacerlo en la mitad del tiempo gracias a la IA&quot;, la pregunta correcta no es cuánto código se escribe por día. Es cuánto le va a costar ese sistema dentro de 12 a 24 meses: en soporte, en correcciones, en cambios y en riesgo.</p>
+<p>El valor real de un software está en cuatro cosas:</p>
+<ul>
+<li><strong>Trazabilidad</strong>: poder saber por qué el sistema hace lo que hace y quién lo decidió.</li>
+<li><strong>Seguridad</strong>: que los datos de sus clientes y su operación estén protegidos.</li>
+<li><strong>Estabilidad</strong>: que no se caiga en el cierre de mes ni en la temporada alta.</li>
+<li><strong>Costo de soporte</strong>: que cada cambio futuro sea predecible y no una sorpresa.</li>
+</ul>
+<h3>Preguntas que todo líder debería hacer antes de aprobar un desarrollo acelerado con IA</h3>
+<ol>
+<li>¿Existe una especificación escrita de lo que se va a construir, con criterios de aceptación que yo pueda entender y aprobar?</li>
+<li>¿Cómo se revisa y prueba el código generado por IA antes de llegar a producción?</li>
+<li>¿Quién es responsable de la arquitectura y cómo se evita que cada módulo quede &quot;parchado&quot; por separado?</li>
+<li>Si mañana cambia una regla de negocio, ¿cuánto cuesta modificarla y quién puede hacerlo?</li>
+<li>¿Qué pasa con la documentación y el código si cambio de proveedor?</li>
+<li>¿Cómo se manejan la seguridad de los datos y el cumplimiento normativo que aplica a mi empresa?</li>
+</ol>
+<p>Si un proveedor no puede responder con claridad, la velocidad que promete probablemente la pagará usted más adelante.</p>
+<h2>Conclusión: IA con disciplina, no IA con prisa</h2>
+<p>La inteligencia artificial ya es parte del desarrollo de software y lo seguirá siendo. La diferencia entre un proyecto que ahorra dinero y uno que se convierte en una carga no está en usar o no usar IA, sino en <strong>cómo</strong> se usa. Con especificaciones claras, criterios verificables y una arquitectura pensada, la IA multiplica la capacidad de un equipo. Sin ellas, multiplica el retrabajo.</p>
+<p>En Software502 trabajamos con ese enfoque: IA aplicada con criterio de ingeniería y de negocio, pensando en el costo de su sistema a largo plazo, no solo en la primera entrega.</p>
+<p><strong>¿Quiere saber dónde está hoy su TCO?</strong> Podemos ayudarle a revisar la arquitectura de su sistema actual, ordenar sus requerimientos en especificaciones claras o diseñar un plan de automatización con IA que tenga sentido para su operación. Agende una sesión de diagnóstico en <a href="https://software502.com">software502.com</a>.</p>
+<hr>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>METR (2025). <em>Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</em>. <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/</a></li>
+<li>Google Cloud / DORA (2024). <em>Highlights from the 10th DORA report</em>. <a href="https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report">https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report</a></li>
+<li>Google Cloud / DORA (2025). <em>State of AI-Assisted Software Development</em>. <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report</a></li>
+</ul>
+</article>
+  </main>
+</body>
+</html>
