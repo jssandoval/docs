@@ -1,4 +1,13 @@
 [
+   {
+    "file": "El mito y la realidad de la inteligencia artificial-20261208.md",
+    "title": "El mito y la realidad de la inteligencia artificial",
+    "slug": "el-mito-y-la-realidad-de-la-inteligencia-artificial",
+    "description": "El mito y la realidad de la inteligencia artificial: entre la frustración cotidiana y la carrera geopolítica Dic 08, 2026 Pocas tecnologías han dividido…",
+    "date": "2026-12-08",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 12
+  },
     {
     "file": "Las predicciones tecnocráticas rumbo a 2027-20261204.md",
     "title": "Las predicciones tecnocráticas rumbo a 2027",
@@ -8,34 +17,7 @@
     "uploadedAt": "2026-12-06T21:29:59.612Z",
     "minutes": 21
   },
-  {
-    "file": "La-Ley-Marco-de-Ciberseguridad-en-Guatemala-20261119.md",
-    "title": "La Ley Marco de Ciberseguridad en Guatemala",
-    "slug": "la-ley-marco-de-ciberseguridad-en-guatemala",
-    "description": "La Ley Marco de Ciberseguridad en Guatemala (Decreto 262026) Fecha: 19 de Noviembre de 2026 Tema: Avances Institucionales, Tipificación Penal y Ponderación…",
-    "date": "2026-11-19",
-    "uploadedAt": "2026-19-04T16:01:11.917Z",
-    "minutes": 10
-  },
-  {
-    "file": "SCRUM-Spec-Driven-Development-20261116.md",
-    "title": "SCRUM Spec Driven Development",
-    "slug": "scrum-spec-driven-development",
-    "description": "<! NOTAS DE PUBLICACIÓN (no se muestran al publicar) Título SEO: SSDD: Scrum + SpecDriven Development para agentes de IA Slug:…",
-    "date": "2026-11-16",
-    "uploadedAt": "2026-16-04T16:01:11.917Z",
-    "minutes": 6
-  },
-  {
-    "file": "La ilusión del código barato-20261104.md",
-    "title": "La ilusión del código barato",
-    "slug": "la-ilusion-del-codigo-barato",
-    "description": "La ilusión del código barato: por qué la IA encareció el desarrollo de software (y cómo estamos pagando la factura) Fecha: 04 de Noviembre de 2026 Tema:…",
-    "date": "2026-11-04",
-    "uploadedAt": "2026-14-04T16:01:11.917Z",
-    "minutes": 11
-  },
-  {
+   {
     "file": "cinco-tecnologias-ia-20261231.md",
     "title": "Cinco tecnologias ia",
     "slug": "cinco-tecnologias-ia",
@@ -72,13 +54,31 @@
     "minutes": 10
   },
   {
-    "file": "El mito y la realidad de la inteligencia artificial-20261208.md",
-    "title": "El mito y la realidad de la inteligencia artificial",
-    "slug": "el-mito-y-la-realidad-de-la-inteligencia-artificial",
-    "description": "El mito y la realidad de la inteligencia artificial: entre la frustración cotidiana y la carrera geopolítica Dic 08, 2026 Pocas tecnologías han dividido…",
-    "date": "2026-12-08",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 12
+    "file": "La-Ley-Marco-de-Ciberseguridad-en-Guatemala-20261119.md",
+    "title": "La Ley Marco de Ciberseguridad en Guatemala",
+    "slug": "la-ley-marco-de-ciberseguridad-en-guatemala",
+    "description": "La Ley Marco de Ciberseguridad en Guatemala (Decreto 262026) Fecha: 19 de Noviembre de 2026 Tema: Avances Institucionales, Tipificación Penal y Ponderación…",
+    "date": "2026-11-19",
+    "uploadedAt": "2026-19-04T16:01:11.917Z",
+    "minutes": 10
+  },
+  {
+    "file": "SCRUM-Spec-Driven-Development-20261116.md",
+    "title": "SCRUM Spec Driven Development",
+    "slug": "scrum-spec-driven-development",
+    "description": "<! NOTAS DE PUBLICACIÓN (no se muestran al publicar) Título SEO: SSDD: Scrum + SpecDriven Development para agentes de IA Slug:…",
+    "date": "2026-11-16",
+    "uploadedAt": "2026-16-04T16:01:11.917Z",
+    "minutes": 6
+  },
+  {
+    "file": "La ilusión del código barato-20261104.md",
+    "title": "La ilusión del código barato",
+    "slug": "la-ilusion-del-codigo-barato",
+    "description": "La ilusión del código barato: por qué la IA encareció el desarrollo de software (y cómo estamos pagando la factura) Fecha: 04 de Noviembre de 2026 Tema:…",
+    "date": "2026-11-04",
+    "uploadedAt": "2026-14-04T16:01:11.917Z",
+    "minutes": 11
   },
   {
     "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
