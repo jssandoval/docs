@@ -1,14 +1,5 @@
 [
   {
-    "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
-    "title": "Por qué el desarrollo asistido por IA suele subir el TCO",
-    "slug": "por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco",
-    "description": "Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…",
-    "date": "2026-11-24",
-    "uploadedAt": "2026-11-24T12:09:52.182Z",
-    "minutes": 8
-  },
-  {
     "file": "ERP-o-automatización-20261122.md",
     "title": "ERP o automatización",
     "slug": "erp-o-automatizacion",
@@ -16,6 +7,15 @@
     "date": "2026-11-22",
     "uploadedAt": "2026-11-24T12:09:52.182Z",
     "minutes": 9
+  },
+  {
+    "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
+    "title": "Por qué el desarrollo asistido por IA suele subir el TCO",
+    "slug": "por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco",
+    "description": "Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…",
+    "date": "2026-11-24",
+    "uploadedAt": "2026-11-24T12:09:52.182Z",
+    "minutes": 8
   },
   {
     "file": "SCRUM-Spec-Driven-Development-20261116.md",
