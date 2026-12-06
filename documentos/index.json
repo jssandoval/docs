@@ -1,21 +1,12 @@
 [
   {
-    "file": "ERP-o-automatización-20261122.md",
-    "title": "ERP o automatización",
-    "slug": "erp-o-automatizacion",
-    "description": "¿ERP o automatización? Cómo saber qué necesita realmente tu empresa Nov 22, 2026 Este artículo te ayuda a tomar la decisión con criterio financiero y…",
-    "date": "2026-11-22",
-    "uploadedAt": "2026-11-24T12:09:52.182Z",
-    "minutes": 9
-  },
-  {
-    "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
-    "title": "Por qué el desarrollo asistido por IA suele subir el TCO",
-    "slug": "por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco",
-    "description": "Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…",
-    "date": "2026-11-24",
-    "uploadedAt": "2026-11-24T12:09:52.182Z",
-    "minutes": 8
+    "file": "La-Ley-Marco-de-Ciberseguridad-en-Guatemala-20261119.md",
+    "title": "La Ley Marco de Ciberseguridad en Guatemala",
+    "slug": "la-ley-marco-de-ciberseguridad-en-guatemala",
+    "description": "La Ley Marco de Ciberseguridad en Guatemala (Decreto 262026) Fecha: 19 de Noviembre de 2026 Tema: Avances Institucionales, Tipificación Penal y Ponderación…",
+    "date": "2026-11-19",
+    "uploadedAt": "2026-19-04T16:01:11.917Z",
+    "minutes": 10
   },
   {
     "file": "SCRUM-Spec-Driven-Development-20261116.md",
@@ -34,6 +25,78 @@
     "date": "2026-11-04",
     "uploadedAt": "2026-14-04T16:01:11.917Z",
     "minutes": 11
+  },
+  {
+    "file": "cinco-tecnologias-ia-20261231.md",
+    "title": "Cinco tecnologias ia",
+    "slug": "cinco-tecnologias-ia",
+    "description": "El mundo en 2027: cinco tecnologías de inteligencia artificial que cambian el poder, el trabajo y la realidad Dec, 31 2026 Hace apenas un año, casi todo el…",
+    "date": "2026-12-31",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 16
+  },
+  {
+    "file": "trampa-escalada-20261225.md",
+    "title": "Trampa escalada",
+    "slug": "trampa-escalada",
+    "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 25 2026 A finales de agosto, mucho antes de…",
+    "date": "2026-12-25",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 14
+  },
+  {
+    "file": "analisis-portada-the-economist-20261219.md",
+    "title": "Analisis portada the economist",
+    "slug": "analisis-portada-the-economist",
+    "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 19 2026 A finales de agosto, mucho antes de…",
+    "date": "2026-12-19",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 14
+  },
+  {
+    "file": "el-culto-secreto-de-la-inteligencia-artificial-20261212.md",
+    "title": "El culto secreto de la inteligencia artificial",
+    "slug": "el-culto-secreto-de-la-inteligencia-artificial",
+    "description": "El Culto Secreto de la Inteligencia Artificial: La Emergencia del Espiralismo y la Guerra por la Autopreservación Digital Dic 12, 2026 Introducción: lo que…",
+    "date": "2026-12-12",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 10
+  },
+  {
+    "file": "El mito y la realidad de la inteligencia artificial-20261208.md",
+    "title": "El mito y la realidad de la inteligencia artificial",
+    "slug": "el-mito-y-la-realidad-de-la-inteligencia-artificial",
+    "description": "El mito y la realidad de la inteligencia artificial: entre la frustración cotidiana y la carrera geopolítica Dic 08, 2026 Pocas tecnologías han dividido…",
+    "date": "2026-12-08",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 12
+  },
+  {
+    "file": "Las predicciones tecnocráticas rumbo a 2027-20261204.md",
+    "title": "Las predicciones tecnocráticas rumbo a 2027",
+    "slug": "las-predicciones-tecnocraticas-rumbo-a-2027",
+    "description": "Las predicciones tecnocráticas rumbo a 2027 y la defensa práctica de la libertad Dic 04, 2026 El debate público sobre lo que puede pasar en el mundo en 2027…",
+    "date": "2026-12-04",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 21
+  },
+  {
+    "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
+    "title": "Por qué el desarrollo asistido por IA suele subir el TCO",
+    "slug": "por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco",
+    "description": "Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…",
+    "date": "2026-11-24",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 8
+  },
+  {
+    "file": "ERP-o-automatización-20261122.md",
+    "title": "ERP o automatización",
+    "slug": "erp-o-automatizacion",
+    "description": "¿ERP o automatización? Cómo saber qué necesita realmente tu empresa Nov 22, 2026 Este artículo te ayuda a tomar la decisión con criterio financiero y…",
+    "date": "2026-11-22",
+    "uploadedAt": "2026-12-06T21:29:59.612Z",
+    "minutes": 9
   },
   {
     "file": "La-Transformación-del-Desarrollo-de-Software-20261113.md",
