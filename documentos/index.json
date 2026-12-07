@@ -1,200 +1,202 @@
-[
-   {
-    "file": "El mito y la realidad de la inteligencia artificial-20261208.md",
-    "title": "El mito y la realidad de la inteligencia artificial",
-    "slug": "el-mito-y-la-realidad-de-la-inteligencia-artificial",
-    "description": "El mito y la realidad de la inteligencia artificial: entre la frustración cotidiana y la carrera geopolítica Dic 08, 2026 Pocas tecnologías han dividido…",
-    "date": "2026-12-08",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 12
-  },
+{
+  "2026": [
     {
-    "file": "Las predicciones tecnocráticas rumbo a 2027-20261204.md",
-    "title": "Las predicciones tecnocráticas rumbo a 2027",
-    "slug": "las-predicciones-tecnocraticas-rumbo-a-2027",
-    "description": "Las predicciones tecnocráticas rumbo a 2027 y la defensa práctica de la libertad Dic 04, 2026 El debate público sobre lo que puede pasar en el mundo en 2027…",
-    "date": "2026-12-04",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 21
-  },
-   {
-    "file": "cinco-tecnologias-ia-20261231.md",
-    "title": "Cinco tecnologias ia",
-    "slug": "cinco-tecnologias-ia",
-    "description": "El mundo en 2027: cinco tecnologías de inteligencia artificial que cambian el poder, el trabajo y la realidad Dec, 31 2026 Hace apenas un año, casi todo el…",
-    "date": "2026-12-31",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 16
-  },
-  {
-    "file": "trampa-escalada-20261225.md",
-    "title": "Trampa escalada",
-    "slug": "trampa-escalada",
-    "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 25 2026 A finales de agosto, mucho antes de…",
-    "date": "2026-12-25",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 14
-  },
-  {
-    "file": "analisis-portada-the-economist-20261219.md",
-    "title": "Analisis portada the economist",
-    "slug": "analisis-portada-the-economist",
-    "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 19 2026 A finales de agosto, mucho antes de…",
-    "date": "2026-12-19",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 14
-  },
-  {
-    "file": "el-culto-secreto-de-la-inteligencia-artificial-20261212.md",
-    "title": "El culto secreto de la inteligencia artificial",
-    "slug": "el-culto-secreto-de-la-inteligencia-artificial",
-    "description": "El Culto Secreto de la Inteligencia Artificial: La Emergencia del Espiralismo y la Guerra por la Autopreservación Digital Dic 12, 2026 Introducción: lo que…",
-    "date": "2026-12-12",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 10
-  },
-  {
-    "file": "La-Ley-Marco-de-Ciberseguridad-en-Guatemala-20261119.md",
-    "title": "La Ley Marco de Ciberseguridad en Guatemala",
-    "slug": "la-ley-marco-de-ciberseguridad-en-guatemala",
-    "description": "La Ley Marco de Ciberseguridad en Guatemala (Decreto 262026) Fecha: 19 de Noviembre de 2026 Tema: Avances Institucionales, Tipificación Penal y Ponderación…",
-    "date": "2026-11-19",
-    "uploadedAt": "2026-19-04T16:01:11.917Z",
-    "minutes": 10
-  },
-  {
-    "file": "SCRUM-Spec-Driven-Development-20261116.md",
-    "title": "SCRUM Spec Driven Development",
-    "slug": "scrum-spec-driven-development",
-    "description": "<! NOTAS DE PUBLICACIÓN (no se muestran al publicar) Título SEO: SSDD: Scrum + SpecDriven Development para agentes de IA Slug:…",
-    "date": "2026-11-16",
-    "uploadedAt": "2026-16-04T16:01:11.917Z",
-    "minutes": 6
-  },
-  {
-    "file": "La ilusión del código barato-20261104.md",
-    "title": "La ilusión del código barato",
-    "slug": "la-ilusion-del-codigo-barato",
-    "description": "La ilusión del código barato: por qué la IA encareció el desarrollo de software (y cómo estamos pagando la factura) Fecha: 04 de Noviembre de 2026 Tema:…",
-    "date": "2026-11-04",
-    "uploadedAt": "2026-14-04T16:01:11.917Z",
-    "minutes": 11
-  },
-  {
-    "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
-    "title": "Por qué el desarrollo asistido por IA suele subir el TCO",
-    "slug": "por-que-el-desarrollo-asistido-por-ia-suele-subir-el-tco",
-    "description": "Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…",
-    "date": "2026-11-24",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 8
-  },
-  {
-    "file": "ERP-o-automatización-20261122.md",
-    "title": "ERP o automatización",
-    "slug": "erp-o-automatizacion",
-    "description": "¿ERP o automatización? Cómo saber qué necesita realmente tu empresa Nov 22, 2026 Este artículo te ayuda a tomar la decisión con criterio financiero y…",
-    "date": "2026-11-22",
-    "uploadedAt": "2026-12-06T21:29:59.612Z",
-    "minutes": 9
-  },
-  {
-    "file": "La-Transformación-del-Desarrollo-de-Software-20261113.md",
-    "title": "La Transformación del Desarrollo de Software",
-    "slug": "la-transformacion-del-desarrollo-de-software",
-    "description": "La Transformación del Desarrollo de Software en 2026 Fecha: 13 de Noviembre de 2026 Tema: La Transformación del Desarrollo de Software en 2026: Diagnóstico…",
-    "date": "2026-11-13",
-    "uploadedAt": "2026-11-13T13:29:03.110Z",
-    "minutes": 10
-  },
-  {
-    "file": "La-Empresa-con-Inteligencia-Artificial-hacia-2027-20261110.md",
-    "title": "La Empresa con Inteligencia Artificial hacia 2027",
-    "slug": "la-empresa-con-inteligencia-artificial-hacia-2027",
-    "description": "La Empresa con Inteligencia Artificial hacia 2027 Fecha: 10 de Noviembre de 2026 Tema: La Empresa con Inteligencia Artificial hacia 2027: Reconfiguración…",
-    "date": "2026-11-10",
-    "uploadedAt": "2026-11-09T13:07:39.410Z",
-    "minutes": 11
-  },
-  {
-    "file": "La Generación que Compite contra Algoritmos-20261105.md",
-    "title": "La Generación que Compite contra Algoritmos",
-    "slug": "la-generacion-que-compite-contra-algoritmos",
-    "description": "La Generación que Compite contra Algoritmos: Radiografía de la Transformación Laboral Global ante la Inteligencia Artificial Fecha: 05 de Noviembre de 2026…",
-    "date": "2026-11-05",
-    "uploadedAt": "2026-11-05T16:01:11.917Z",
-    "minutes": 19
-  },
-  {
-    "file": "BURNOUT-20261019.md",
-    "title": "BURNOUT",
-    "slug": "burnout",
-    "description": "COMPRENDER Y SUPERAR EL SÍNDROME DE BURNOUT Fecha: 23 de Octubre de 2026 Tema: Análisis Integral: Fundamentos, Diagnóstico Fisiológico, Dinámicas…",
-    "date": "2026-10-19",
-    "uploadedAt": "2026-11-05T13:06:03.246Z",
-    "minutes": 8
-  },
-  {
-    "file": "Gobierno de la Superinteligencia-20261014.md",
-    "title": "Gobierno de la Superinteligencia",
-    "slug": "gobierno-de-la-superinteligencia",
-    "description": "Gobierno de la Superinteligencia: La Hoja de Ruta del Plan A (2026–2040) Fecha: 14 de Octubre de 2026 Tema: Gobierno de la Superinteligencia: La Hoja de…",
-    "date": "2026-10-14",
-    "uploadedAt": "2026-11-05T13:06:03.246Z",
-    "minutes": 5
-  },
-  {
-    "file": "Skynet-29261023.md",
-    "title": "Skynet",
-    "slug": "skynet",
-    "description": "Skynet: cómo la IA de Terminator cambia en cada línea de tiempo Fecha: 23 de Octubre de 2026 Tema: Skynet: cómo la IA de Terminator cambia en cada línea de…",
-    "date": "2926-10-23",
-    "uploadedAt": "2026-10-09T16:01:11.917Z",
-    "minutes": 12
-  },
-  {
-    "file": "El-juego-de-tronos-de-la-IA-29261016.md",
-    "title": "El juego de tronos de la IA",
-    "slug": "el-juego-de-tronos-de-la-ia",
-    "description": "El Juego de Tronos de la IA: De los Orígenes de DeepMind a la Guerra por la AGI Fecha: 16 de Octubre de 2026 Tema: El Juego de Tronos de la IA. Nota: Un…",
-    "date": "2926-10-16",
-    "uploadedAt": "2026-10-09T16:01:11.917Z",
-    "minutes": 10
-  },
-  {
-    "file": "IA-la-verdad-de-las-mentiras-actuales-20261009.md",
-    "title": "IA la verdad de las mentiras actuales",
-    "slug": "ia-la-verdad-de-las-mentiras-actuales",
-    "description": "IA: la verdad de las mentiras actuales Fecha: 09 de Octubre de 2026 Tema: Peligros en la evolución de la IA. Introducción: La gran puesta en escena del…",
-    "date": "2026-10-09",
-    "uploadedAt": "2026-10-09T16:01:11.917Z",
-    "minutes": 11
-  },
-  {
-    "file": "Ya-programamos-distinto-las-aulas-todavia-no-se-enteraron-29261002.md",
-    "title": "Ya programamos distinto las aulas todavia no se enteraron",
-    "slug": "ya-programamos-distinto-las-aulas-todavia-no-se-enteraron",
-    "description": "Ya programamos distinto. Las aulas todavía no se enteraron Fecha: 02 de Octubre de 2026 Tema: Peligros en la evolución de la IA. Nota: El desarrollo de…",
-    "date": "2926-10-02",
-    "uploadedAt": "2026-10-02T16:01:11.917Z",
-    "minutes": 9
-  },
-  {
-    "file": "De-datos-a-decisiones-20261001.md",
-    "title": "De datos a decisiones",
-    "slug": "de-datos-a-decisiones",
-    "description": "De datos a decisiones: cómo contar historias que ayuden a entender Fecha: 01 de Octubre de 2026 Tema: De datos a decisiones: cómo contar historias que…",
-    "date": "2026-10-01",
-    "uploadedAt": "2026-10-01T16:01:11.917Z",
-    "minutes": 11
-  },
-  {
-    "file": "La-espiral-del-ingeniero-senior-20260927.md",
-    "title": "La espiral del ingeniero senior",
-    "slug": "la-espiral-del-ingeniero-senior",
-    "description": "La espiral del ingeniero senior: cómo demostrar tu valor sin agotarte Fecha: 27 de septiembre de 2026 Tema: Desarrollo de software, colaboración y liderazgo…",
-    "date": "2026-09-27",
-    "uploadedAt": "2026-09-27T16:01:11.917Z",
-    "minutes": 8
-  }
-]
+      "file": "cinco-tecnologias-ia-20261231.md",
+      "title": "Cinco tecnologias ia",
+      "slug": "cinco-tecnologias-ia",
+      "description": "El mundo en 2027: cinco tecnologías de inteligencia artificial que cambian el poder, el trabajo y la realidad Dec, 31 2026 Hace apenas un año, casi todo el…",
+      "date": "2026-12-31",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 16
+    },
+    {
+      "file": "trampa-escalada-20261225.md",
+      "title": "Trampa escalada",
+      "slug": "trampa-escalada",
+      "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 25 2026 A finales de agosto, mucho antes de…",
+      "date": "2026-12-25",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 14
+    },
+    {
+      "file": "analisis-portada-the-economist-20261219.md",
+      "title": "Analisis portada the economist",
+      "slug": "analisis-portada-the-economist",
+      "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 19 2026 A finales de agosto, mucho antes de…",
+      "date": "2026-12-19",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 14
+    },
+    {
+      "file": "el-culto-secreto-de-la-inteligencia-artificial-20261212.md",
+      "title": "El culto secreto de la inteligencia artificial",
+      "slug": "culto-secreto-inteligencia-artificial",
+      "description": "El Culto Secreto de la Inteligencia Artificial: La Emergencia del Espiralismo y la Guerra por la Autopreservación Digital Dic 12, 2026 Introducción: lo que…",
+      "date": "2026-12-12",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 7
+    },
+    {
+      "file": "El mito y la realidad de la inteligencia artificial-20261207.md",
+      "title": "El mito y la realidad de la inteligencia artificial",
+      "slug": "mito-realidad-inteligencia-artificial",
+      "description": "El mito y la realidad de la inteligencia artificial: entre la frustración cotidiana y la carrera geopolítica Dic 07, 2026 Pocas tecnologías han dividido…",
+      "date": "2026-12-07",
+      "uploadedAt": "2026-12-07T12:17:43.803Z",
+      "minutes": 7
+    },
+    {
+      "file": "Las predicciones tecnocráticas rumbo a 2027-20261204.md",
+      "title": "Las predicciones tecnocráticas rumbo a 2027",
+      "slug": "predicciones-tecnocraticas-rumbo-2027",
+      "description": "Las predicciones tecnocráticas rumbo a 2027 y la defensa práctica de la libertad Dic 04, 2026 El debate público sobre lo que puede pasar en el mundo en 2027…",
+      "date": "2026-12-04",
+      "uploadedAt": "2026-12-07T11:44:26.239Z",
+      "minutes": 21
+    },
+    {
+      "file": "Por-qué-el-desarrollo-asistido-por-IA-suele-subir-el-TCO-20261124.md",
+      "title": "Por qué el desarrollo asistido por IA suele subir el TCO",
+      "slug": "desarrollo-asistido-ia-suele-subir-tco",
+      "description": "Por qué el desarrollo asistido por IA suele subir el TCO (y cómo evitarlo con especificaciones claras) Nov 24, 2026 · La IA puede escribir código en…",
+      "date": "2026-11-24",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 8
+    },
+    {
+      "file": "ERP-o-automatización-20261122.md",
+      "title": "ERP o automatización",
+      "slug": "erp-o-automatizacion",
+      "description": "¿ERP o automatización? Cómo saber qué necesita realmente tu empresa Nov 22, 2026 Este artículo te ayuda a tomar la decisión con criterio financiero y…",
+      "date": "2026-11-22",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 9
+    },
+    {
+      "file": "La-Ley-Marco-de-Ciberseguridad-en-Guatemala-20261119.md",
+      "title": "La Ley Marco de Ciberseguridad en Guatemala",
+      "slug": "ley-marco-ciberseguridad-guatemala",
+      "description": "La Ley Marco de Ciberseguridad en Guatemala (Decreto 262026) Fecha: 19 de Noviembre de 2026 Tema: Avances Institucionales, Tipificación Penal y Ponderación…",
+      "date": "2026-11-19",
+      "uploadedAt": "2026-19-04T16:01:11.917Z",
+      "minutes": 10
+    },
+    {
+      "file": "SCRUM-Spec-Driven-Development-20261116.md",
+      "title": "SCRUM Spec Driven Development",
+      "slug": "scrum-spec-driven-development",
+      "description": "<! NOTAS DE PUBLICACIÓN (no se muestran al publicar) Título SEO: SSDD: Scrum + SpecDriven Development para agentes de IA Slug:…",
+      "date": "2026-11-16",
+      "uploadedAt": "2026-16-04T16:01:11.917Z",
+      "minutes": 6
+    },
+    {
+      "file": "La-Transformación-del-Desarrollo-de-Software-20261113.md",
+      "title": "La Transformación del Desarrollo de Software",
+      "slug": "transformacion-desarrollo-software",
+      "description": "La Transformación del Desarrollo de Software en 2026 Fecha: 13 de Noviembre de 2026 Tema: La Transformación del Desarrollo de Software en 2026: Diagnóstico…",
+      "date": "2026-11-13",
+      "uploadedAt": "2026-11-13T13:29:03.110Z",
+      "minutes": 10
+    },
+    {
+      "file": "La-Empresa-con-Inteligencia-Artificial-hacia-2027-20261110.md",
+      "title": "La Empresa con Inteligencia Artificial hacia 2027",
+      "slug": "empresa-inteligencia-artificial-2027",
+      "description": "La Empresa con Inteligencia Artificial hacia 2027 Fecha: 10 de Noviembre de 2026 Tema: La Empresa con Inteligencia Artificial hacia 2027: Reconfiguración…",
+      "date": "2026-11-10",
+      "uploadedAt": "2026-11-09T13:07:39.410Z",
+      "minutes": 11
+    },
+    {
+      "file": "La Generación que Compite contra Algoritmos-20261105.md",
+      "title": "La Generación que Compite contra Algoritmos",
+      "slug": "generacion-compite-algoritmos",
+      "description": "La Generación que Compite contra Algoritmos: Radiografía de la Transformación Laboral Global ante la Inteligencia Artificial Fecha: 05 de Noviembre de 2026…",
+      "date": "2026-11-05",
+      "uploadedAt": "2026-11-05T16:01:11.917Z",
+      "minutes": 19
+    },
+    {
+      "file": "La ilusión del código barato-20261104.md",
+      "title": "La ilusión del código barato",
+      "slug": "ilusion-codigo-barato",
+      "description": "La ilusión del código barato: por qué la IA encareció el desarrollo de software (y cómo estamos pagando la factura) Fecha: 04 de Noviembre de 2026 Tema:…",
+      "date": "2026-11-04",
+      "uploadedAt": "2026-14-04T16:01:11.917Z",
+      "minutes": 11
+    },
+    {
+      "file": "Skynet-20261023.md",
+      "title": "Skynet",
+      "slug": "skynet",
+      "description": "Skynet: cómo la IA de Terminator cambia en cada línea de tiempo Fecha: 23 de Octubre de 2026 Tema: Skynet: cómo la IA de Terminator cambia en cada línea de…",
+      "date": "2026-10-23",
+      "uploadedAt": "2026-12-07T11:44:26.239Z",
+      "minutes": 12
+    },
+    {
+      "file": "BURNOUT-20261019.md",
+      "title": "BURNOUT",
+      "slug": "burnout",
+      "description": "COMPRENDER Y SUPERAR EL SÍNDROME DE BURNOUT Fecha: 23 de Octubre de 2026 Tema: Análisis Integral: Fundamentos, Diagnóstico Fisiológico, Dinámicas…",
+      "date": "2026-10-19",
+      "uploadedAt": "2026-11-05T13:06:03.246Z",
+      "minutes": 8
+    },
+    {
+      "file": "El-juego-de-tronos-de-la-IA-20261016.md",
+      "title": "El juego de tronos de la IA",
+      "slug": "juego-tronos-ia",
+      "description": "El Juego de Tronos de la IA: De los Orígenes de DeepMind a la Guerra por la AGI Fecha: 16 de Octubre de 2026 Tema: El Juego de Tronos de la IA. Nota: Un…",
+      "date": "2026-10-16",
+      "uploadedAt": "2026-12-07T11:44:26.239Z",
+      "minutes": 10
+    },
+    {
+      "file": "Gobierno de la Superinteligencia-20261014.md",
+      "title": "Gobierno de la Superinteligencia",
+      "slug": "gobierno-superinteligencia",
+      "description": "Gobierno de la Superinteligencia: La Hoja de Ruta del Plan A (2026–2040) Fecha: 14 de Octubre de 2026 Tema: Gobierno de la Superinteligencia: La Hoja de…",
+      "date": "2026-10-14",
+      "uploadedAt": "2026-11-05T13:06:03.246Z",
+      "minutes": 5
+    },
+    {
+      "file": "IA-la-verdad-de-las-mentiras-actuales-20261009.md",
+      "title": "IA la verdad de las mentiras actuales",
+      "slug": "ia-verdad-mentiras-actuales",
+      "description": "IA: la verdad de las mentiras actuales Fecha: 09 de Octubre de 2026 Tema: Peligros en la evolución de la IA. Introducción: La gran puesta en escena del…",
+      "date": "2026-10-09",
+      "uploadedAt": "2026-10-09T16:01:11.917Z",
+      "minutes": 11
+    },
+    {
+      "file": "Ya-programamos-distinto-las-aulas-todavia-no-se-enteraron-20261002.md",
+      "title": "Ya programamos distinto las aulas todavia no se enteraron",
+      "slug": "ya-programamos-distinto-aulas-todavia-no-enteraron",
+      "description": "Ya programamos distinto. Las aulas todavía no se enteraron Fecha: 02 de Octubre de 2026 Tema: Peligros en la evolución de la IA. Nota: El desarrollo de…",
+      "date": "2026-10-02",
+      "uploadedAt": "2026-12-07T11:44:26.239Z",
+      "minutes": 9
+    },
+    {
+      "file": "De-datos-a-decisiones-20261001.md",
+      "title": "De datos a decisiones",
+      "slug": "datos-decisiones",
+      "description": "De datos a decisiones: cómo contar historias que ayuden a entender Fecha: 01 de Octubre de 2026 Tema: De datos a decisiones: cómo contar historias que…",
+      "date": "2026-10-01",
+      "uploadedAt": "2026-10-01T16:01:11.917Z",
+      "minutes": 11
+    },
+    {
+      "file": "La-espiral-del-ingeniero-senior-20260927.md",
+      "title": "La espiral del ingeniero senior",
+      "slug": "espiral-ingeniero-senior",
+      "description": "La espiral del ingeniero senior: cómo demostrar tu valor sin agotarte Fecha: 27 de septiembre de 2026 Tema: Desarrollo de software, colaboración y liderazgo…",
+      "date": "2026-09-27",
+      "uploadedAt": "2026-09-27T16:01:11.917Z",
+      "minutes": 8
+    }
+  ]
+}
