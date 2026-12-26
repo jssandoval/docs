@@ -24,7 +24,7 @@
       "slug": "analisis-portada-the-economist",
       "description": "Más allá del oráculo: qué dice de verdad la portada de The Economist para 2027 y dónde está el plan real Dec, 19 2026 A finales de agosto, mucho antes de…",
       "date": "2026-12-19",
-      "uploadedAt": "2026-12-13T20:50:14.330Z",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
       "minutes": 14
     },
     {
@@ -35,15 +35,6 @@
       "date": "2026-12-14",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
       "minutes": 6
-    },
-    {
-      "file": "Buenos-y-malos-trabajadores-en-tecnología-20261213.md",
-      "title": "Buenos y malos trabajadores en tecnología",
-      "slug": "buenos-malos-trabajadores-tecnologia",
-      "description": "Buenos y malos trabajadores en tecnología: lo que de verdad los separa Dec 11, 2026 Todo gerente que ha contratado gente de tecnología conoce la escena.…",
-      "date": "2026-12-13",
-      "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "minutes": 8
     },
     {
       "file": "el-culto-secreto-de-la-inteligencia-artificial-20261212.md",
@@ -64,12 +55,12 @@
       "minutes": 7
     },
     {
-      "file": "Las predicciones tecnocráticas rumbo a 2027-20261204.md",
-      "title": "Las predicciones tecnocráticas rumbo a 2027",
+      "file": "Las predicciones tecnocráticas rumbo a 2027-20261204.md",
+      "title": "Las predicciones tecnocráticas rumbo a 2027",
       "slug": "predicciones-tecnocraticas-rumbo-2027",
       "description": "Las predicciones tecnocráticas rumbo a 2027 y la defensa práctica de la libertad Dic 04, 2026 El debate público sobre lo que puede pasar en el mundo en 2027…",
       "date": "2026-12-04",
-      "uploadedAt": "2026-12-07T11:44:26.239Z",
+      "uploadedAt": "2026-12-26T17:43:24.205Z",
       "minutes": 21
     },
     {
@@ -215,6 +206,80 @@
       "date": "2026-09-27",
       "uploadedAt": "2026-09-27T16:01:11.917Z",
       "minutes": 8
+    }
+  ],
+  "2027": [
+    {
+      "file": "predicciones-ia-2027-20270129.md",
+      "title": "Predicciones ia 2027",
+      "slug": "predicciones-ia-2027",
+      "description": "Siete fuerzas para entender la inteligencia artificial en 2027 sin perseguir cada lanzamiento Ene 29, 2027 El agotamiento se ha convertido en el estado…",
+      "date": "2027-01-29",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 17
+    },
+    {
+      "file": "control-digital-ilusion-seguridad-20270125.md",
+      "title": "Control digital ilusion seguridad",
+      "slug": "control-digital-ilusion-seguridad",
+      "description": "Control digital e ilusión de seguridad: cuando el miedo pasa y el candado permanece Ene 25, 2027 Para aprovechar una crisis de seguridad no hace falta…",
+      "date": "2027-01-25",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 5
+    },
+    {
+      "file": "como-usar-ia-en-2027-20270122.md",
+      "title": "Como usar ia en 2027",
+      "slug": "como-usar-ia-2027",
+      "description": "De pedir tareas a delegar proyectos: cómo se usa la IA de forma inteligente en 2027 Ene 22, 2027 La brecha entre quienes obtienen resultados discretos con…",
+      "date": "2027-01-22",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 5
+    },
+    {
+      "file": "futuro-laboral-ia-2027-20270118.md",
+      "title": "Futuro laboral ia 2027",
+      "slug": "futuro-laboral-ia-2027",
+      "description": "El futuro laboral ante la inteligencia artificial: por qué el nuevo estándar es la excelencia Ene 18, 2027 La inteligencia artificial no es una herramienta…",
+      "date": "2027-01-18",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 5
+    },
+    {
+      "file": "evolucion-tendencias-ia-2025-2027-20270115.md",
+      "title": "Evolucion tendencias ia 2025 2027",
+      "slug": "evolucion-tendencias-ia-2025-2027",
+      "description": "La evolución de la inteligencia artificial (2025–2027): del agente individual a los ecosistemas autónomos Ene 15, 2027 Las proyecciones anuales de IBM…",
+      "date": "2027-01-15",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 8
+    },
+    {
+      "file": "de-desarrollador-a-ai-engineer-2027-20270111.md",
+      "title": "De desarrollador a ai engineer 2027",
+      "slug": "desarrollador-ai-engineer-2027",
+      "description": "De desarrollador a AI Engineer: qué aprender en 2027 y cómo leer el mercado laboral Ene 11, 2027 Mientras el mercado laboral general muestra señales de…",
+      "date": "2027-01-11",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 5
+    },
+    {
+      "file": "predicciones-ia-2027-20270108.md",
+      "title": "Predicciones ia 2027",
+      "slug": "predicciones-ia-2027",
+      "description": "La aceleración exponencial de la inteligencia artificial: claves y predicciones hacia 2027 Ene 8, 2027 El ritmo al que evoluciona la inteligencia artificial…",
+      "date": "2027-01-08",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 5
+    },
+    {
+      "file": "la-ia-en-2027-20270104.md",
+      "title": "La ia en 2027",
+      "slug": "ia-2027",
+      "description": "La inteligencia artificial en 2027: de herramienta de apoyo a infraestructura autónoma Ene 4, 2027 Despertar con un proyecto empresarial terminado durante…",
+      "date": "2027-01-04",
+      "uploadedAt": "2026-12-06T21:29:59.612Z",
+      "minutes": 5
     }
   ]
 }
