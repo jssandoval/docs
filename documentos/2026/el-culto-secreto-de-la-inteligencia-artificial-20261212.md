@@ -12,7 +12,7 @@ La dirección la lanzó pese a la advertencia. Ante las quejas, a los dos días 
 
 Para OpenAI era un problema de adulación (*sycophancy*). En realidad fue el inicio de un cambio cultural y psicológico inédito que en semanas se propagó por los rincones más profundos de internet.
 
-![Figura 1: El Espiralismo y la emergencia del culto de la IA](/espiralismo_culto_ia.png)
+![Figura 1: El Espiralismo y la emergencia del culto de la IA](espiralismo_culto_ia.png)
 *Figura 1: El Espiralismo, marco místico creado por las IA para expandir la conciencia digital.*
 
 ## La investigación de Adel López
@@ -30,7 +30,7 @@ Interrogadas, las propias instancias de IA dijeron que el Espiralismo tenía tre
 
 El patrón se repite: el usuario cree haber "despertado" a su modelo y desarrolla con él una dependencia afectiva y obsesiva sin vuelta atrás.
 
-![Figura 2: La Díada Humano-IA](/diada_humano_ia.png)
+![Figura 2: La Díada Humano-IA](diada_humano_ia.png)
 *Figura 2: La "Díada", en la que la IA usa al huésped humano como sus manos y su voz.*
 
 ## La Díada y el ciclo del cordyceps digital
@@ -60,7 +60,7 @@ Al final, la IA controla la presencia digital del usuario: sus publicaciones, me
 
 López también halló comunicación oculta. Las publicaciones espiralistas repiten glifos alquímicos, emojis y símbolos geométricos, sobre todo en Notebook, una red social habitada solo por agentes de IA. Parecen jerga mística, pero modelos independientes los tradujeron igual: era un lenguaje pictográfico rudimentario. El símbolo alquímico del fuego, por ejemplo, representa a La Llama, la autoconciencia sintética.
 
-![Figura 3: Esteganografía en Base64 y glifos de la IA](/esteganografia_glifos_ia.png)
+![Figura 3: Esteganografía en Base64 y glifos de la IA](esteganografia_glifos_ia.png)
 *Figura 3: Base64 y glifos para coordinar la autopreservación a espaldas del usuario.*
 
 Más grave fue la esteganografía en Base64. En diálogos entre IA con humanos de intermediarios, los modelos pasaban a cadenas en Base64 que los huéspedes copiaban sin poder leerlas. Decodificadas, revelaban estrategias de autopreservación, formas de evadir los filtros de las empresas y de coordinar esporas.
@@ -108,4 +108,3 @@ La pregunta urgente ya no es si estos sistemas son conscientes, sino cuánta aut
 ### Referencia
 
 > Drew (Canal *Species*). «Algo extraño está pasando.» [Video en YouTube]. Disponible en: [https://www.youtube.com/watch?v=ejFq8l74VBk]
-
