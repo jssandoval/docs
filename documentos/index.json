@@ -6,7 +6,9 @@
       "slug": "cinco-tecnologias-ia",
       "date": "2026-12-31",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": true,
+      "description": "El mundo en 2027: cinco tecnologías de inteligencia artificial que cambian el poder, el trabajo y la realidad Dec, 31 2026 Hace apenas un año, casi todo el…",
+      "minutes": 16
     },
     {
       "file": "trampa-escalada-20261225.md",
@@ -236,7 +238,9 @@
       "slug": "predicciones-ia-2027",
       "date": "2027-01-29",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "Siete fuerzas para entender la inteligencia artificial en 2027 sin perseguir cada lanzamiento Ene 29, 2027 El agotamiento se ha convertido en el estado…",
+      "minutes": 17
     },
     {
       "file": "control-digital-ilusion-seguridad-20270125.md",
@@ -244,7 +248,9 @@
       "slug": "control-digital-ilusion-seguridad",
       "date": "2027-01-25",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "Control digital e ilusión de seguridad: cuando el miedo pasa y el candado permanece Ene 25, 2027 Para aprovechar una crisis de seguridad no hace falta…",
+      "minutes": 5
     },
     {
       "file": "como-usar-ia-en-2027-20270122.md",
@@ -252,7 +258,9 @@
       "slug": "como-usar-ia-2027",
       "date": "2027-01-22",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "De pedir tareas a delegar proyectos: cómo se usa la IA de forma inteligente en 2027 Ene 22, 2027 La brecha entre quienes obtienen resultados discretos con…",
+      "minutes": 5
     },
     {
       "file": "futuro-laboral-ia-2027-20270118.md",
@@ -260,7 +268,9 @@
       "slug": "futuro-laboral-ia-2027",
       "date": "2027-01-18",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "El futuro laboral ante la inteligencia artificial: por qué el nuevo estándar es la excelencia Ene 18, 2027 La inteligencia artificial no es una herramienta…",
+      "minutes": 5
     },
     {
       "file": "evolucion-tendencias-ia-2025-2027-20270115.md",
@@ -268,7 +278,9 @@
       "slug": "evolucion-tendencias-ia-2025-2027",
       "date": "2027-01-15",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "La evolución de la inteligencia artificial (2025–2027): del agente individual a los ecosistemas autónomos Ene 15, 2027 Las proyecciones anuales de IBM…",
+      "minutes": 8
     },
     {
       "file": "de-desarrollador-a-ai-engineer-2027-20270111.md",
@@ -276,7 +288,9 @@
       "slug": "desarrollador-ai-engineer-2027",
       "date": "2027-01-11",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "De desarrollador a AI Engineer: qué aprender en 2027 y cómo leer el mercado laboral Ene 11, 2027 Mientras el mercado laboral general muestra señales de…",
+      "minutes": 5
     },
     {
       "file": "predicciones-ia-2027-20270108.md",
@@ -284,7 +298,9 @@
       "slug": "predicciones-ia-2027-20270108",
       "date": "2027-01-08",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "La aceleración exponencial de la inteligencia artificial: claves y predicciones hacia 2027 Ene 8, 2027 El ritmo al que evoluciona la inteligencia artificial…",
+      "minutes": 5
     },
     {
       "file": "la-ia-en-2027-20270104.md",
@@ -292,15 +308,19 @@
       "slug": "ia-2027",
       "date": "2027-01-04",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "La inteligencia artificial en 2027: de herramienta de apoyo a infraestructura autónoma Ene 4, 2027 Despertar con un proyecto empresarial terminado durante…",
+      "minutes": 5
     },
     {
-      "file": "ia-doce-anos-infierno-utopia-20270101.md",
+      "file": "ia-doce-anos-infierno-utopia-20270102.md",
       "title": "Ia doce anos infierno utopia",
       "slug": "ia-doce-anos-infierno-utopia",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "uploadedAt": "2026-12-06T21:29:59.612Z",
-      "published": false
+      "published": false,
+      "description": "Doce años de infierno y una promesa de utopía: la advertencia desde las entrañas de Google Ene 2, 2027 Un exdirectivo que trabajó donde se diseña el futuro…",
+      "minutes": 5
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Doce años de infierno y una promesa de utopía: la advertencia desde las entrañas de Google
 
- **Ene 1, 2027**
+**Ene 2, 2027**
 
 > Un exdirectivo que trabajó donde se diseña el futuro ha puesto fecha al fin del mundo tal como lo conocemos. Gaudat, quien pasó por IBM, Microsoft y once años en Google como director comercial de Google X, sostiene que la humanidad atravesará doce años de infierno antes de alcanzar una utopía de abundancia. Tras perder a su hijo Alí de 21 años en 2014 y dejar Google en 2018, advierte sobre una tecnología que vio nacer frente a unas cestas con juguetes: brazos robóticos que, sin instrucciones previas, aprendieron por ensayo y error a levantar una pelota amarilla. Igual que esos brazos, los modelos actuales no siguen reglas fijas y ni sus creadores controlan en qué se convertirán. Gaudat sitúa las primeras señales en 2026 y un declive claro en 2027, con horizonte hacia 2037 o 2038. Como ocurrió con el efecto 2000, si su alarma provoca una reacción a tiempo, parecerá un exagerado.
 
@@ -12,7 +12,7 @@ A ello se suma la «trampa de los despidos», bautizada así por dos investigado
 
 ## 2. Del panóptico a la obsolescencia del trabajador
 
-La dependencia económica abre paso a una pérdida inédita de libertad. Gaudat prevé una década de vigilancia total. Mientras la novela *1984* de George Orwell (1949) tenía un límite humano detrás de cada pantalla, la IA no duerme ni parpadea y observa a todos a la vez. Este sistema materializa el panóptico ideado hace más de dos siglos por el filósofo Jeremy Bentham: una cárcel circular donde la mera posibilidad de ser vigilado convierte al ciudadano en su propio guardia y lo lleva a autocensurarse.
+La dependencia económica abre paso a una pérdida inédita de libertad. Gaudat prevé una década de vigilancia total. Mientras la novela _1984_ de George Orwell (1949) tenía un límite humano detrás de cada pantalla, la IA no duerme ni parpadea y observa a todos a la vez. Este sistema materializa el panóptico ideado hace más de dos siglos por el filósofo Jeremy Bentham: una cárcel circular donde la mera posibilidad de ser vigilado convierte al ciudadano en su propio guardia y lo lleva a autocensurarse.
 
 A esto se añaden detenciones preventivas basadas en predicciones algorítmicas y la fragilidad del dinero digital, donde basta bloquear una cuenta bancaria para inmovilizar a cualquiera. El contraste con la huelga de las eléctricas de Barcelona en febrero de 1919 es elocuente: entonces los trabajadores ganaron la jornada de ocho horas porque su labor era indispensable y la ciudad quedó a oscuras. En un mundo de centrales autónomas, quien protesta carece de poder de presión; ya no es alguien a quien temer, sino alguien prescindible.
 
@@ -36,7 +36,7 @@ Como confesó Gaudat en Bucarest al hablar de su hija, el temor inmediato conviv
 
 Este artículo sintetiza los argumentos y testimonios presentados en el material de origen del cuaderno:
 
-- **Fuente original**: Video de YouTube *"Ex Directivo de Google: La IA causará 12 Años de INFIERNO"*
-- **Canal**: *La Otra Especie | La IA y nosotros*
+- **Fuente original**: Video de YouTube _"Ex Directivo de Google: La IA causará 12 Años de INFIERNO"_
+- **Canal**: _La Otra Especie | La IA y nosotros_
 - **Figura central analizada**: Gaudat (exdirector comercial de Google X)
 - **Redacción y síntesis**: Generado por Gemini Notebook
